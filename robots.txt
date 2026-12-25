@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /p/
+Sitemap: https://ahmeddwinyy.github.io/sheetaty/sitemap.xml
