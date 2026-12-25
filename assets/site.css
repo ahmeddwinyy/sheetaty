@@ -214,4 +214,4 @@ a:focus-visible,button:focus-visible,.btn:focus-visible,select:focus-visible,inp
 .pricebar .p small{font-size:16px;font-weight:600}
 .pricebar .was{font-size:15px;color:#8a9a94;text-decoration:line-through}
 .pricebar .note{font-size:13px;color:#5d6f69}
-.samplebtn{display:inline-flex;align-items:center;gap:8px;margin:2px 0 6px}
+.samplebtn{display:inline-flex;align-items:center;gap:8px;margin:2px auto 14px}
