@@ -1,0 +1,16 @@
+{
+  "name": "شيتاتي — شيتات تأسيس عربية",
+  "short_name": "شيتاتي",
+  "description": "أوراق عمل تأسيس عربية جاهزة للطباعة باسم طفلك، مجانًا وبدون تسجيل.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/sheetaty/",
+  "scope": "/sheetaty/",
+  "display": "standalone",
+  "background_color": "#fff7ec",
+  "theme_color": "#0e6b57",
+  "icons": [
+    {"src": "https://ahmeddwinyy.github.io/sheetaty/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "https://ahmeddwinyy.github.io/sheetaty/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
